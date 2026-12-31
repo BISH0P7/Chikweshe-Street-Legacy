@@ -1,0 +1,26 @@
+# Godot 4
+.godot/
+.import/
+.export/
+.export_template/
+*.translation
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Build output
+build/
+dist/
+exports/
+*.apk
+*.aab
+*.keystore
+*.jks
+
+# Temporary files
+*.tmp
+*.bak
