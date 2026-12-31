@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="assets/chikweshe-cover.png" alt="CHIKWESHE — Streetside Football Legacy" width="100%">
-
 <br>
 
 # CHIKWESHE
