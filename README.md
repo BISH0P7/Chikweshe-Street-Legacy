@@ -2,6 +2,8 @@
 
 <br>
 
+<img src="assets/chikweshe-cover.jpg" alt="CHIKWESHE cover artwork" width="100%">
+
 # CHIKWESHE
 
 ### **STREETSIDE FOOTBALL. COMMUNITY PRIDE. A LEGACY EARNED.**
@@ -176,7 +178,7 @@ The project will be developed in modular systems so gameplay, characters, enviro
 ```text
 CHIKWESHE/
 ├── assets/
-│   └── chikweshe-cover.png
+│   └── chikweshe-cover.jpg
 ├── docs/
 ├── scenes/
 ├── scripts/
