@@ -9,10 +9,10 @@
 ### **STREETSIDE FOOTBALL. COMMUNITY PRIDE. A LEGACY EARNED.**
 
 <p>
-  <img src="https://img.shields.io/badge/PROJECT-IN%20DEVELOPMENT-E2B34A?style=for-the-badge" alt="In development">
-  <img src="https://img.shields.io/badge/ENGINE-GODOT%204-478CBF?style=for-the-badge&logo=godotengine&logoColor=white" alt="Godot 4">
-  <img src="https://img.shields.io/badge/PLATFORM-ANDROID%20FIRST-3C9B63?style=for-the-badge&logo=android&logoColor=white" alt="Android first">
-  <img src="https://img.shields.io/badge/SETTING-ZIMBABWE-BC7A3D?style=for-the-badge" alt="Zimbabwe inspired">
+ <img src="https://img.shields.io/badge/PROJECT-IN%20DEVELOPMENT-E2B34A?style=for-the-badge" alt="In development">
+ <img src="https://img.shields.io/badge/ENGINE-GODOT%204-478CBF?style=for-the-badge&logo=godotengine&logoColor=white" alt="Godot 4">
+ <img src="https://img.shields.io/badge/PLATFORM-ANDROID%20FIRST-3C9B63?style=for-the-badge&logo=android&logoColor=white" alt="Android first">
+ <img src="https://img.shields.io/badge/SETTING-ZIMBABWE-BC7A3D?style=for-the-badge" alt="Zimbabwe inspired">
 </p>
 
 **Born on the streets. Built by the community. Remembered as a legend.**
@@ -23,7 +23,7 @@
 
 ---
 
-## 🟨 The vision
+## The vision
 
 **CHIKWESHE** is a grassroots football game inspired by the streets, neighbourhoods and community pitches of Zimbabwe.
 
@@ -33,13 +33,13 @@ Inspired by the atmosphere of **Bindura, Zimbabwe**, CHIKWESHE aims to build a b
 
 > **The journey comes first. The reputation is earned. The legacy belongs to the community.**
 
-## ⚽ Game modes
+## Game modes
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🧑 Player Career
+### Player Career
 
 Start as an ordinary young player and grow through the local football scene.
 
@@ -53,7 +53,7 @@ Start as an ordinary young player and grow through the local football scene.
 </td>
 <td width="50%" valign="top">
 
-### 🧢 Manager Career
+### Manager Career
 
 Build a neighbourhood club or take responsibility for a struggling one.
 
@@ -69,7 +69,7 @@ Build a neighbourhood club or take responsibility for a struggling one.
 <tr>
 <td width="50%" valign="top">
 
-### 🏟️ Exhibition
+### Exhibition
 
 Jump into a match without starting a career.
 
@@ -80,7 +80,7 @@ Jump into a match without starting a career.
 </td>
 <td width="50%" valign="top">
 
-### 🏆 Community Challenges
+### Community Challenges
 
 Take on focused football scenarios built around local stories.
 
@@ -94,7 +94,7 @@ Take on focused football scenarios built around local stories.
 </tr>
 </table>
 
-## 🌍 The world
+## The world
 
 CHIKWESHE is built around a compact, lived-in world inspired by everyday places and experiences.
 
@@ -107,7 +107,7 @@ CHIKWESHE is built around a compact, lived-in world inspired by everyday places 
 
 The world should feel varied and believable: maintained places beside unfinished buildings, worn goalposts beside cared-for homes, busy roads beside quiet open spaces.
 
-### 🌦️ A world with changing conditions
+### A world with changing conditions
 
 Weather and surfaces are part of the football experience.
 
@@ -119,7 +119,7 @@ Weather and surfaces are part of the football experience.
 
 Rain should be seasonal and believable, not an effect that appears every few minutes.
 
-## 🤝 A community that remembers
+## A community that remembers
 
 NPCs are intended to be part of the world, not background decorations.
 
@@ -131,7 +131,7 @@ NPCs are intended to be part of the world, not background decorations.
 
 Choices and actions should have consequences. A single bad match should not destroy a career, but repeated poor performances or disciplinary problems can cost a player their place.
 
-## 🎮 Football built for the setting
+## Football built for the setting
 
 The game is planned around multiple forms of grassroots football:
 
@@ -141,13 +141,13 @@ The game is planned around multiple forms of grassroots football:
 
 Matches can take place on different surfaces and in different community settings. The same core football systems should support playable matches and match simulation.
 
-## 🧭 The long-term journey
+## The long-term journey
 
 The base game focuses on the rise from an unknown young player to a **Community Legend**.
 
 A future expansion may continue the journey into academies, trials, professional clubs, transfers and national-level football. Those stages are not the starting point of the base game.
 
-## 🎨 Visual direction
+## Visual direction
 
 CHIKWESHE aims for grounded, high-detail realism rather than glossy or exaggerated presentation.
 
@@ -159,7 +159,7 @@ CHIKWESHE aims for grounded, high-detail realism rather than glossy or exaggerat
 
 The target is a world that feels lived in, not like a polished showroom.
 
-## 🛠️ Technology
+## Technology
 
 | Area | Planned technology |
 |---|---|
@@ -173,12 +173,12 @@ The target is a world that feels lived in, not like a polished showroom.
 
 The project will be developed in modular systems so gameplay, characters, environments, UI and career logic can evolve without turning the codebase into one large scene or script.
 
-## 📁 Repository structure
+## Repository structure
 
 ```text
 CHIKWESHE/
 ├── assets/
-│   └── chikweshe-cover.jpg
+│ └── chikweshe-cover.jpg
 ├── docs/
 ├── scenes/
 ├── scripts/
@@ -189,7 +189,7 @@ CHIKWESHE/
 
 This is the initial project foundation. Gameplay systems and production assets will be added as they are developed and tested.
 
-## 🚧 Development status
+## Development status
 
 **CHIKWESHE is in the planning and early development stage.**
 
@@ -205,7 +205,7 @@ This is the initial project foundation. Gameplay systems and production assets w
 
 This repository will track the actual development. Features will only be marked complete when they exist and have been tested.
 
-## 🧱 Development principles
+## Development principles
 
 1. **Authenticity over spectacle** — local football culture should feel believable.
 2. **No fake functionality** — unfinished systems must be clearly identified.
@@ -214,7 +214,7 @@ This repository will track the actual development. Features will only be marked 
 5. **Consequences matter** — player and manager decisions should shape the journey.
 6. **Respect the setting** — Zimbabwe-inspired details should be specific, varied and grounded.
 
-## 📌 Project note
+## Project note
 
 CHIKWESHE is an original game project. Its setting is inspired by real grassroots football experiences in Zimbabwe, while its fictional locations, clubs, characters and stories will be developed for the game.
 
