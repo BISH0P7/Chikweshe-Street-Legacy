@@ -1,0 +1,14 @@
+; CHIKWESHE — Godot 4 project foundation
+; The game systems and scenes will be added in subsequent development steps.
+
+config_version=5
+
+[application]
+config/name="CHIKWESHE"
+config/description="Grassroots football. Community pride. A legacy earned."
+run/main_scene=""
+
+[rendering]
+renderer/rendering_method="mobile"
+renderer/rendering_method.mobile="mobile"
+textures/default_filters/use_nearest_mipmap_filter=false
